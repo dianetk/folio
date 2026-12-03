@@ -1,5 +1,6 @@
 // nav.js
 const PAGES = [
+  "prints.html",
   "motion-explorations.html",
   "xlsx.html",
   "msk-vdk.html",
